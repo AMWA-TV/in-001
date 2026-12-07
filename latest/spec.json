@@ -17,7 +17,7 @@
       "MXL does not define a control API, so documenting requirements will help promote interoperability."
     ],
     "how_does_it_work": [
-      "Gives requirements for setting paramters and querying status of MXL Writers and Readers."
+      "Gives requirements for setting parameters and querying status of MXL Writers and Readers."
     ]
   }
 }
