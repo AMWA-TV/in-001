@@ -19,7 +19,7 @@ This repository holds the source of a work artifact published as an **AMWA Incre
 
 ### How does it work?
 
-- Gives requirements for setting paramters and querying status of MXL Writers and Readers.
+- Gives requirements for setting parameters and querying status of MXL Writers and Readers.
 
 
 This work artifact is published as an **AMWA Increment (IN)**. Increments are intended to make public the ongoing progress of a working group without locking decisions into a formal specification. While the technical details contained in this repository do not constitute a stable or finalized specification, readers should note that Increments are Draft Specifications as defined in the AMWA IPR Policy. The provisions of the policy apply, including the requirement for early disclosure. You can expect the content to evolve incrementally based on ongoing testing, consensus-building, and community input. Public review is encouraged! Please post an Issue to the Repo to submit questions, feedback, or propose changes.
